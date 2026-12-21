@@ -7,7 +7,8 @@
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
     "sync:vendor": "node scripts/sync-vendor.mjs",
-    "build": "node scripts/sync-vendor.mjs"
+    "build": "node scripts/sync-vendor.mjs && node scripts/generate-sidebar.mjs",
+    "generate:sidebar": "node scripts/generate-sidebar.mjs"
   },
   "devDependencies": {
     "docsify": "^5.1.0",
