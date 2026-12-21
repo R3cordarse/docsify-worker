@@ -1,0 +1,14 @@
+node_modules/
+.wrangler/
+.dev.vars
+*.log
+.config/
+.home/
+.wrangler-home/
+.npm-cache/
+.pnpm-store/
+.cache/
+.local/
+.wrangler-login.*
+.wrangler-dev.*
+.wrangler-deploy.log

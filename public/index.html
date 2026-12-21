@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="使用 Docsify 和 Cloudflare Workers 搭建的文档站点" />
+  <title>Docsify</title>
+  <!-- Docsify 5 官方默认主题（core），系统深色模式时自动切换 -->
+  <link rel="stylesheet" href="/vendor/docsify/core.min.css" />
+  <link rel="stylesheet" href="/vendor/docsify/core-dark.min.css" media="(prefers-color-scheme: dark)" />
+</head>
+<body>
+  <div id="app">加载中...</div>
+
+  <script>
+    window.$docsify = {
+      name: 'Docsify',
+      loadSidebar: true,
+      subMaxLevel: 2,
+      homepage: 'README.md',
+      maxLevel: 3,
+      search: {
+        placeholder: '搜索文档...',
+        noData: '没有找到相关内容',
+        paths: 'auto',
+      },
+      pagination: {
+        previous: '上一页',
+        next: '下一页',
+      },
+    };
+  </script>
+  <script src="/vendor/docsify/docsify.min.js"></script>
+  <script src="/vendor/docsify/search.min.js"></script>
+</body>
+</html>

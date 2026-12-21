@@ -1,0 +1,15 @@
+{
+  "name": "docsify-worker",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Docsify documentation site deployed on Cloudflare Workers",
+  "scripts": {
+    "dev": "wrangler dev",
+    "deploy": "wrangler deploy",
+    "sync:vendor": "node scripts/sync-vendor.mjs"
+  },
+  "devDependencies": {
+    "docsify": "^5.1.0",
+    "wrangler": "latest"
+  }
+}
