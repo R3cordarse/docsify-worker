@@ -15,6 +15,7 @@
   <script>
     window.$docsify = {
       name: 'Docsify',
+      nameLink: '#/',
       loadSidebar: true,
       subMaxLevel: 2,
       homepage: 'README.md',
@@ -28,9 +29,15 @@
         previous: '上一页',
         next: '下一页',
       },
+      copyCode: {
+        buttonText: '复制',
+        errorText: '复制失败',
+        successText: '已复制',
+      },
     };
   </script>
   <script src="/vendor/docsify/docsify.min.js"></script>
   <script src="/vendor/docsify/search.min.js"></script>
+  <script src="/vendor/docsify/copy-code.min.js"></script>
 </body>
 </html>

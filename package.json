@@ -11,6 +11,7 @@
   },
   "devDependencies": {
     "docsify": "^5.1.0",
+    "docsify-copy-code": "^3.0.2",
     "wrangler": "latest"
   }
 }
