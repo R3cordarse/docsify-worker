@@ -6,7 +6,8 @@
   "scripts": {
     "dev": "wrangler dev",
     "deploy": "wrangler deploy",
-    "sync:vendor": "node scripts/sync-vendor.mjs"
+    "sync:vendor": "node scripts/sync-vendor.mjs",
+    "build": "node scripts/sync-vendor.mjs"
   },
   "devDependencies": {
     "docsify": "^5.1.0",
