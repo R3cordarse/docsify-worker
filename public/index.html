@@ -24,6 +24,37 @@
       transition: opacity 0.2s ease;
     }
     .download-btn:hover { opacity: 0.85; }
+
+    /* 左侧目录开关：竖排文字标签 */
+    .sidebar-toggle {
+      width: 22px;
+    }
+    .sidebar-toggle-button {
+      flex-direction: row;
+      justify-content: center;
+      align-items: center;
+      width: 22px;
+      height: 80px;
+      margin-block: 0;
+      padding: 0;
+      border-radius: 0 var(--border-radius) var(--border-radius) 0;
+    }
+    .sidebar-toggle-button span {
+      display: none;
+    }
+    .sidebar-toggle-button::after {
+      content: "展开目录";
+      writing-mode: vertical-rl;
+      text-orientation: upright;
+      font-size: 11px;
+      font-weight: 600;
+      letter-spacing: 1px;
+      line-height: 1;
+      white-space: nowrap;
+    }
+    body:has(.sidebar.show) .sidebar-toggle-button::after {
+      content: "收起目录";
+    }
   </style>
 </head>
 <body>
