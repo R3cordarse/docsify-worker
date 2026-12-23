@@ -17,7 +17,7 @@ npm install -g pnpm
 2. 执行下面的命令：
 
 ```text
-npx @deepseek-ai/dsh web
+npx @deepseek-ai/dsh@alpha web
 ```
 
 首次运行时，npx 会提示下载 `@deepseek-ai/dsh`，按提示确认即可。

@@ -1,1 +1,1 @@
-npx @deepseek-ai/dsh web
+npx @deepseek-ai/dsh@alpha web
